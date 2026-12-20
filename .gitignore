@@ -1,0 +1,60 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+credentials.json
+*.pem
+.streamlit/secrets.toml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Local datasets and processed data
+/data/
+/processed/
+
+# Trained models
+/models/
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Training outputs
+runs/
+checkpoints/
+wandb/
+mlruns/
+
+# Frontend dependencies
+node_modules/
+
+# Build files
+build/
+dist/
