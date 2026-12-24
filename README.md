@@ -214,26 +214,3 @@ AquaFarm solves this by incorporating a **District Intelligence Lookup** coverin
 3. **Fertiliser Advice:** Recommended soil inputs reflect general agronomic suitability; actual fertilizer application must follow local Krishi Vigyan Kendra (KVK) soil test reports.
 
 ---
-
-## 10. How to Explain AquaFarm in 2 Minutes (Presentation Script)
-
-> *"Good morning, respected teacher and evaluators. Today I am presenting **AquaFarm: A Water-Aware Crop Recommendation and Yield Prediction System with District Intelligence**.*
->
-> *### 1. The Problem*
-> *Indian agriculture depends heavily on the monsoon, but traditional crop tools treat rainfall as a static, disconnected number and demand obscure soil parameters that farmers do not know. Recommending high-water crops without checking regional water outlooks leads to severe crop failure.*
->
-> *### 2. How the Rainfall Model Works*
-> *We analyzed 45 years of daily gridded meteorological data from IMD and HuggingFace across 4,964 land points. We aggregated this into Kharif and Rabi seasons for all Indian states. Using chronological expanding-window validation to prevent future data leakage, our Ridge Regression model estimates upcoming seasonal rainfall, achieving a positive skill score of +4.5% over the climatological normal.*
->
-> *### 3. District Intelligence & Auto-Fill*
-> *Instead of forcing farmers to measure complex soil properties, we built a geographical lookup covering **652 Indian districts across 34 states**. When a farmer selects their state and district (for example, Punjab and Ludhiana), the system automatically populates high-resolution SoilGrids measurements: elevation (240 m), soil clay content (28%), soil pH (7.8), and organic carbon.*
->
-> *### 4. How the Crop Recommendation Model Works*
-> *Rather than relying solely on a small synthetic Kaggle dataset, we conducted a comparative study using a **34,903-record real-world district dataset spanning 18 years across 24 major crops**. Our Random Forest model achieves **83.5% Top-1 accuracy** and **96.6% Top-3 accuracy**, ensuring that the farmer is presented with realistic, agronomically viable crop choices.*
->
-> *### 5. How the Yield Model Works*
-> *For each recommended crop, our yield regression model projects expected productivity in tonnes per hectare, achieving an $R^2$ of up to 0.87 on unseen future years.*
->
-> *### 6. Summary*
-> *Through our clean Streamlit app, a farmer simply selects their state, district, and season. The app automatically looks up their soil, forecasts the monsoon, recommends the top 3 crops, and estimates expected yield. It is a scientifically grounded, data-driven tool designed for real Indian agriculture.*
-
